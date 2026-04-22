@@ -1,0 +1,78 @@
+.interests {
+  background: var(--bg-primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1px;
+  background: var(--border-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.card {
+  background: var(--bg-primary);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  transition: border-top-color 0.3s ease;
+  border-top: 2px solid transparent;
+}
+
+.card:hover {
+  border-top-color: var(--accent-green);
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 16px;
+  line-height: 1;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent-green);
+  padding: 6px 10px;
+  background: rgba(0, 255, 140, 0.05);
+  border: 1px solid var(--border-subtle);
+  display: inline-block;
+  align-self: flex-start;
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 24px;
+  }
+
+  .icon {
+    font-size: 32px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 13px;
+  }
+}

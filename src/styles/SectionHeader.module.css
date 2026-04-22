@@ -1,0 +1,28 @@
+.header {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 48px;
+  color: var(--text-primary);
+}
+
+.number {
+  color: var(--accent-green);
+}
+
+.separator {
+  color: var(--text-muted);
+}
+
+.title {
+  color: var(--text-primary);
+}
+
+@media (max-width: 800px) {
+  .header {
+    font-size: 12px;
+    margin-bottom: 32px;
+  }
+}

@@ -1,0 +1,146 @@
+.resume {
+  background: var(--bg-primary);
+  padding-bottom: 80px;
+}
+
+.downloadBtn {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  padding: 14px 28px;
+  background: var(--accent-green);
+  color: var(--bg-primary);
+  border: 1px solid var(--accent-green);
+  margin-bottom: 48px;
+  transition: all 0.2s ease;
+}
+
+.downloadBtn:hover {
+  background: transparent;
+  color: var(--accent-green);
+}
+
+.content {
+  max-width: 900px;
+}
+
+.section {
+  margin-bottom: 56px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.item {
+  margin-bottom: 32px;
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 20px;
+}
+
+.itemTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.itemSubtitle {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.itemDate {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.bulletList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bulletList li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.bulletList li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent-green);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chips span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 6px 10px;
+  background: rgba(0, 255, 140, 0.05);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+}
+
+.techGroup {
+  margin-bottom: 20px;
+}
+
+.techLabel {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-green);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 800px) {
+  .downloadBtn {
+    width: 100%;
+  }
+
+  .itemHeader {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .itemTitle {
+    font-size: 16px;
+  }
+
+  .itemSubtitle {
+    font-size: 14px;
+  }
+
+  .itemDate {
+    font-size: 12px;
+  }
+
+  .bulletList li {
+    font-size: 13px;
+  }
+}
